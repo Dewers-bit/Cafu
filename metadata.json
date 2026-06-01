@@ -1,0 +1,6 @@
+{
+  "name": "CIZ Comércio e Serviços",
+  "description": "Website institucional e de soluções corporativas petrolíferas e comerciais da CIZ Lda. em Angola. Inclui simulação de orçamentos e formulários interativos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
